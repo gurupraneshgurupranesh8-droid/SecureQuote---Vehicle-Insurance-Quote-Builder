@@ -1,0 +1,27 @@
+.main-header {
+    background-color: var(--secondary-color);
+    padding: 20px var(--spacing);
+}
+
+.main-header h1,
+.main-header p {
+    color: #ffffff;
+}
+
+.main-content {
+    width: 90%;
+    max-width: 900px;
+    margin: 32px auto;
+}
+
+.quote-section {
+    background-color: var(--card-color);
+    padding: 24px;
+    border-radius: var(--border-radius);
+}
+
+.main-footer {
+    text-align: center;
+    padding: 16px;
+    color: var(--secondary-color);
+}

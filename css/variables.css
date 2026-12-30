@@ -1,0 +1,14 @@
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #1e293b;
+    --accent-color: #16a34a;
+
+    --background-color: #f1f5f9;
+    --card-color: #ffffff;
+    --text-color: #0f172a;
+    --border-color: #cbd5e1;
+
+    --font-family: Arial, sans-serif;
+    --border-radius: 10px;
+    --spacing: 16px;
+}
